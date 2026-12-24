@@ -1,0 +1,32 @@
+{
+  "at_utc": "2026-12-24T11:28:05.329157+00:00",
+  "launch_controller_sha256": "6ce68beba56ecf84f7feed55df80c02609bb51a2fa7d537818744f8df3b0375e",
+  "owner": "mxrayan",
+  "rule": "Submission attempted at most once; recover accounting if result is unknown.",
+  "source_sha256": {
+    "docs/eipm/PERSONALITY_NATIVE_CURRICULUM_2026-12-24.md": "972f96529748a82d1e838c4599df40f7a55e3a2cc053a8b8059921a6839b3fe2",
+    "evaluation/eipm/gemma_n0/receipts/magnolia_582474_complete_scope_comparison_20261124.json": "ebd06f0d9587a14c29a274248a9d7ab4bc1df0695af4b2fc91d652ec18a97839",
+    "evaluation/eipm/gemma_n0/receipts/magnolia_582665_local_verification_20261224.json": "fdd6a48152b572b9dfce4d1218689465acddeea7782b2c4bab510e4f1fcc33bb",
+    "evaluation/eipm/gemma_n0/receipts/magnolia_582665_native_learnability_20261224.json": "65b66db1a15227364d7177a1ffe0daaefbb1a1291676b6b9af220b737e35806d",
+    "evaluation/eipm/gemma_n0/receipts/native_curriculum_owner_plan_20261224.json": "139972076a9cdda12b93e7d9f04aa77e03da8135ccdf3622e5f53529a40294f3",
+    "scripts/eipm/gemma_n0/conditional_successor_report.py": "543170ac6c32fb7b996d194259c9a4ac5cbdcc6406c8daeac26695a3d0adb670",
+    "scripts/eipm/gemma_n0/cumulative_bindings.py": "0e09cc22db00ca8c3573836791df395c6dbe10f3ca0b5b88f03102d55923df20",
+    "scripts/eipm/gemma_n0/cumulative_recovery.py": "bf797ea047eeb06b9630a2a25a53fedb9efa222bcbbcc5ffcf49772fcbfa0e13",
+    "scripts/eipm/gemma_n0/cumulative_result_analysis.py": "8e0982e758ad81d735c474101fdd2e271d4dee3e124d33fc7f1e129e0c50b6c7",
+    "scripts/eipm/gemma_n0/cumulative_successor.py": "db8db63f14f0164cd6e00f06f654d04f033a64594f0342c5f16b954d9578ba34",
+    "scripts/eipm/gemma_n0/governed_response.py": "bc69b2fa38eb416229e51d1dc36c84dbb4cd84924141a603ed1b7deac7ebe8b2",
+    "scripts/eipm/gemma_n0/live_namespace_custody.py": "7bde912edf49ffd1227f47d2bbf77068d6c0d79c7f65159b9e49a36522505533",
+    "scripts/eipm/gemma_n0/magnolia_native_curriculum_20261224.py": "7ec300032d4d1a87af3a5721ac548572733c7bd44a357cca07cabcb6c15e39d5",
+    "scripts/eipm/gemma_n0/magnolia_native_curriculum_20261224.sbatch": "ad2d4918213b86d51b5ef374a4e28156cc69799ff5647ca232fa6f4188bb5736",
+    "scripts/eipm/gemma_n0/magnolia_native_learnability_20261124.py": "3e0c08225e819a3cc91653f579cd03bd9ec714270c9b41e7873946bbf2b7e83f",
+    "tests/personality/test_native_curriculum.py": "16d2cc72976ff1563c66383651afb7d8c8acc5976902022b968e9e52914978a7"
+  },
+  "staged_public_sha256": {
+    "/homes/01/mxrayan/rayan-compute/jobs/rayan-native-curriculum-20261224-live.py": "7bde912edf49ffd1227f47d2bbf77068d6c0d79c7f65159b9e49a36522505533",
+    "/homes/01/mxrayan/rayan-compute/jobs/rayan-native-curriculum-20261224-owner-plan.json": "139972076a9cdda12b93e7d9f04aa77e03da8135ccdf3622e5f53529a40294f3",
+    "/homes/01/mxrayan/rayan-compute/jobs/rayan-native-curriculum-20261224.py": "7ec300032d4d1a87af3a5721ac548572733c7bd44a357cca07cabcb6c15e39d5",
+    "/homes/01/mxrayan/rayan-compute/jobs/rayan-native-curriculum-20261224.sbatch": "ad2d4918213b86d51b5ef374a4e28156cc69799ff5647ca232fa6f4188bb5736"
+  },
+  "submission_command": "sbatch --parsable --output=/homes/01/mxrayan/rayan-compute/rayan-personality/slurm/rayan-native-curriculum-20261224-%j.out --error=/homes/01/mxrayan/rayan-compute/rayan-personality/slurm/rayan-native-curriculum-20261224-%j.err /homes/01/mxrayan/rayan-compute/jobs/rayan-native-curriculum-20261224.sbatch",
+  "verification_receipt_sha256": "42d6d2c62ea52e28203f52b816e3cf803b5be1da6d7e68c27f3220aa7ba98c2b"
+}
