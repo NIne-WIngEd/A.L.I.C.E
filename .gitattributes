@@ -1,2 +1,17 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Personality workers, reviewed inputs and FBM records carry byte-exact pins.
+# Keep Linux and Windows checkouts identical even with core.autocrlf enabled.
+/scripts/eipm/gemma_n0/*.py text eol=lf
+/scripts/eipm/gemma_n0/*.sbatch text eol=lf
+/tests/personality/*.py text eol=lf
+/evaluation/eipm/gemma_n0/receipts/*.json text eol=lf
+/docs/eipm/PERSONALITY_*.md text eol=lf
+/training/fbm/base_assembly/personality_primary_teaching*.seed.json text eol=lf
+/docs/fable-builder/traces/FBM_TRACE_20261003_RETAINED_INFERENCE_CONSTRUCTION.jsonl text eol=lf
+
+# Preserve immutable receipt bytes already bound into the November 21 dispatch.
+/evaluation/eipm/gemma_n0/receipts/conditional_scope_interruption_20261121.json -text whitespace=cr-at-eol
+/evaluation/eipm/gemma_n0/receipts/conditional_scope_recovery_verification_20261121.json -text whitespace=cr-at-eol
+/evaluation/eipm/gemma_n0/receipts/conditional_scope_recovery_startup_20261121.json -text whitespace=cr-at-eol
